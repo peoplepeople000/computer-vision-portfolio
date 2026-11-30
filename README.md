@@ -21,8 +21,8 @@ Each project also includes a short account of the experiments and technical deci
 | Project 1 · Constellation search | Project 2 · Microscopy contours |
 | --- | --- |
 | ![Pisces training-scene overlay](01-restoration-and-constellations/assets/constellation.jpg) | ![Annotated and predicted cell boundaries in two modalities](02-geometry-and-cell-matching/assets/cell-contours.jpg) |
-| **Project 3 · Vehicle tracking** | **Project 4 · Masked image reconstruction (Q1)** |
-| ![Vehicle identities, tracks and apparent speed](03-tracking-and-penalty-kicks/assets/traffic.jpg) | [![Bicycles with masked patches on the left and the MAE reconstruction on the right](04-reconstruction-and-nyc-geolocation/assets/reconstruction.png)](04-reconstruction-and-nyc-geolocation/README.md) |
+| **Project 3 · Vehicle tracking** | **Project 4 · NYCGuessr: comparing candidate addresses (Kaggle Q4)** |
+| ![Vehicle identities, tracks and apparent speed](03-tracking-and-penalty-kicks/assets/traffic.jpg) | [![Four views of a Bronx query and the two sites selected with and without photo evidence](04-reconstruction-and-nyc-geolocation/assets/four-view-address-comparison.jpg)](04-reconstruction-and-nyc-geolocation/README.md#four-view-comparison) |
 
 **Runnable example.** The penalty-kick project includes the trained inference models and derived features needed to regenerate the team's 900-row submission on CPU. [Run the replay](03-tracking-and-penalty-kicks/README.md#replay-the-submission)
 
