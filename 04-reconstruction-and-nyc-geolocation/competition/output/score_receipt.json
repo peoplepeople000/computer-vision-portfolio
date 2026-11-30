@@ -1,0 +1,12 @@
+{
+  "ref": "58704236",
+  "fileName": "direct_photo_and_neighbor_support.csv",
+  "date": "2026-11-22 05:26:49.113000",
+  "description": "Three-address photo and neighborhood; 11864 official sites; 362f63d5cec6",
+  "status": "SubmissionStatus.COMPLETE",
+  "publicScore": "0.51040",
+  "privateScore": "",
+  "sha256": "362f63d5cec6cb92e11d9d192e63de555fb5ae79bcbc180129df089c3b3718ec",
+  "checked_utc": "2026-11-22T05:27:14.268704+00:00",
+  "competition": "nycguessr-cs-gy-6643-fall-26"
+}

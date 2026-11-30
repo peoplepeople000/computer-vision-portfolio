@@ -1,0 +1,7 @@
+# Python 3.12, exact versions used for the verified CPU replay.
+numpy==2.5.5
+pandas==2.3.3
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+threadpoolctl==3.8.0
